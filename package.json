@@ -1,6 +1,6 @@
 {
   "name": "flutterwave-node-v3",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "The official Node.JS integration library for Flutterwave v3 payment APIs",
   "main": "index.js",
   "scripts": {
@@ -14,9 +14,9 @@
   "author": "Flutterwave Developers",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.17.0",
+    "axios": "^1.18.0",
     "eslint-config-prettier": "^8.10.2",
-    "joi": "17.8.3",
+    "joi": "^17.13.7",
     "md5": "^2.3.0",
     "node-forge": "^1.4.0",
     "q": "^1.5.1",
